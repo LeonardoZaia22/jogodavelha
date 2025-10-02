@@ -1,4 +1,4 @@
-/* Reset básico cyberpunk */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -20,7 +20,7 @@ body {
   position: relative;
 }
 
-/* Background cyberpunk com gradientes animados */
+
 .wallpaper-bg {
   position: relative;
   background: 
@@ -36,7 +36,8 @@ body {
   100% { background-position: 0% 50%; }
 }
 
-/* Efeito de scanlines */
+
+
 .wallpaper-bg::after {
   content: '';
   position: absolute;
@@ -60,7 +61,7 @@ body {
   100% { transform: translateY(4px); }
 }
 
-/* Efeitos de luz neon */
+
 .neon-glow {
   position: absolute;
   width: 100%;

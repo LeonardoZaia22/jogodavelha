@@ -1,4 +1,4 @@
-/* Reset e configurações base */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -13,7 +13,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Container principal do app */
+
 .app-container {
   display: flex;
   flex-direction: column;
@@ -29,7 +29,6 @@ body {
   position: relative;
 }
 
-/* Efeito de brilho sutil no background */
 .app-container::before {
   content: '';
   position: absolute;
@@ -69,7 +68,7 @@ body {
   background: linear-gradient(90deg, transparent, #7877c6, transparent);
 }
 
-/* Container do jogo */
+
 .tic-tac-toe-container {
   text-align: center;
   background: rgba(18, 18, 24, 0.8);
@@ -97,7 +96,7 @@ body {
   background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
 }
 
-/* Tabuleiro elegante */
+
 .ttt-board {
   display: grid;
   grid-template-columns: repeat(3, 100px);
@@ -162,7 +161,6 @@ body {
   transition: transform 0.1s;
 }
 
-/* Estilos para X e O */
 .square.x-move {
   color: #7877c6;
   text-shadow: 0 0 20px rgba(120, 119, 198, 0.4);
@@ -190,7 +188,6 @@ body {
   }
 }
 
-/* Mensagens elegantes */
 .winner-message {
   color: #ffffff;
   margin: 25px 0;
@@ -217,7 +214,7 @@ body {
   display: inline-block;
 }
 
-/* Botões elegantes */
+
 .buttons-container {
   margin-top: 30px;
   display: flex;
@@ -280,7 +277,7 @@ body {
   transition: transform 0.1s;
 }
 
-/* Placar elegante */
+
 .scores-container {
   margin-top: 30px;
   padding: 20px;
@@ -331,7 +328,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Centralização */
+
 .game-wrapper {
   display: flex;
   flex-direction: column;
@@ -342,7 +339,7 @@ body {
   margin: 0 auto;
 }
 
-/* Responsividade */
+
 @media (max-width: 600px) {
   .app-container {
     padding: 30px 15px;
